@@ -1,4 +1,4 @@
-# Self hosted deployment
+# Deployment (self hosted server)
 This page concerns the deployment of our application ('MilliWS') in a production environment based on an Arch-Linux VPS.
 
 To have our meteor application hosted on this distribution, securing it and to be able to scale it up later, we need the following software components:
